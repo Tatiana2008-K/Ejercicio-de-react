@@ -1,4 +1,4 @@
-from FastAPI import fastAPI, HTTException
+from fastapi import fastAPI, HTTException
 from .db import conectar
 from .schemas import Lote, loteNuevo
 app = fastAPI(title = "API de lotes")
